@@ -1,6 +1,6 @@
 {
-    "versao": "1.7.2",
-    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.7.2/AfixLoja-1.7.2.zip",
-    "sha256": "602aaa894edaf55af10f7530d6abd5d47cb12fc439f117408d16aede3c5a2406",
-    "notas": "Orcamento E-commerce: novo modelo Comparacao de precos (produtos lado a lado no PDF, desconto e frete opcionais)."
+    "versao": "1.7.3.1",
+    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.7.3.1/AfixLoja-1.7.3.1.zip",
+    "sha256": "87d8df1d94aa59e6399e92a5292ba17c88ed3474a5dae09dd4b67ee0341b89ac",
+    "notas": "Envios ao Drive (pedidos, layouts, logotipos, montagem) agora respeitam o intervalo de 2 minutos das planilhas, evitando o limite de requisicoes do Google; e-mail da producao so com anexos; link da montagem reservado antes do envio; log de cada PC enviado ao Drive para suporte."
 }
