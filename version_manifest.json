@@ -1,6 +1,6 @@
 {
     "versao": "1.8",
     "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8/AfixLoja-1.8.zip",
-    "sha256": "9530a861956fb3c20d1560ea6cf8b80665a2e8105e74ef1282db474b7a406e16",
-    "notas": "Montar Layout em aco inox (46x15 e 50x20) com vetorizacao da logo e biblioteca de vetores; novo status Aguardando aprovacao; planilha do ML marca 'et enviada' na observacao; Subir pedidos guarda um JSON por pedido no Drive; OS do Full com os mesmos campos para produtos manuais."
+    "sha256": "8881460df29cd79ee3ba0ff5830c731d7cef5cb315032931d099dc23abd9ad8b",
+    "notas": "Novo Troferu 3D (previa 3D, layout e arte/facas) no fluxo de pedidos de trofeu; Montar Layout em aco inox (46x15 e 50x20) com vetorizacao da logo e biblioteca de vetores; novo status Aguardando aprovacao; planilha do ML marca 'et enviada'; Subir pedidos guarda um JSON por pedido no Drive; OS do Full com os mesmos campos para produtos manuais."
 }
