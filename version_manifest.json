@@ -1,6 +1,6 @@
 {
-    "versao": "1.7.3.1",
-    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.7.3.1/AfixLoja-1.7.3.1.zip",
-    "sha256": "87d8df1d94aa59e6399e92a5292ba17c88ed3474a5dae09dd4b67ee0341b89ac",
-    "notas": "Envios ao Drive (pedidos, layouts, logotipos, montagem) agora respeitam o intervalo de 2 minutos das planilhas, evitando o limite de requisicoes do Google; e-mail da producao so com anexos; link da montagem reservado antes do envio; log de cada PC enviado ao Drive para suporte."
+    "versao": "1.8",
+    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8/AfixLoja-1.8.zip",
+    "sha256": "9530a861956fb3c20d1560ea6cf8b80665a2e8105e74ef1282db474b7a406e16",
+    "notas": "Montar Layout em aco inox (46x15 e 50x20) com vetorizacao da logo e biblioteca de vetores; novo status Aguardando aprovacao; planilha do ML marca 'et enviada' na observacao; Subir pedidos guarda um JSON por pedido no Drive; OS do Full com os mesmos campos para produtos manuais."
 }
