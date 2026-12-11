@@ -1,6 +1,6 @@
 {
-    "versao": "1.8",
-    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8/AfixLoja-1.8.zip",
-    "sha256": "8881460df29cd79ee3ba0ff5830c731d7cef5cb315032931d099dc23abd9ad8b",
-    "notas": "Novo Troferu 3D (previa 3D, layout e arte/facas) no fluxo de pedidos de trofeu; Montar Layout em aco inox (46x15 e 50x20) com vetorizacao da logo e biblioteca de vetores; novo status Aguardando aprovacao; planilha do ML marca 'et enviada'; Subir pedidos guarda um JSON por pedido no Drive; OS do Full com os mesmos campos para produtos manuais."
+    "versao": "1.8.1",
+    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.1/AfixLoja-1.8.1.zip",
+    "sha256": "ed92b63eb7fe5ea222810e4d5f17a75f2924fa1300b09e5b88807f3fb9835ac0",
+    "notas": "Envio de mensagens do ML pelo AfixLoja (primeiro contato, resposta e mensagens frequentes); etiqueta de entrega e nota fiscal (DANFE) no detalhe do pedido do ML; nome da fatura como nome do cliente nos pedidos novos; correcoes no fluxo do Troferu 3D e no PDF do Full."
 }
