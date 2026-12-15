@@ -1,6 +1,6 @@
 {
-    "versao": "1.8.1",
-    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.1/AfixLoja-1.8.1.zip",
-    "sha256": "ed92b63eb7fe5ea222810e4d5f17a75f2924fa1300b09e5b88807f3fb9835ac0",
-    "notas": "Envio de mensagens do ML pelo AfixLoja (primeiro contato, resposta e mensagens frequentes); etiqueta de entrega e nota fiscal (DANFE) no detalhe do pedido do ML; nome da fatura como nome do cliente nos pedidos novos; correcoes no fluxo do Troferu 3D e no PDF do Full."
+    "versao": "1.8.2",
+    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.2/AfixLoja-1.8.2.zip",
+    "sha256": "2f410dee95f6da1d6a8708b3105f2fa4054873fab6d308651de0e49d972c5929",
+    "notas": "Aprovacao Layout: botao Editar no layout pronto anexado ao pedido (corrige pedido, cliente e e-mail ou troca o arquivo)."
 }
