@@ -1,6 +1,6 @@
 {
-    "versao": "1.8.3",
-    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.3/AfixLoja-1.8.3.zip",
-    "sha256": "0aff04cfcf2008bdf27a85ca5ca153170955c0f868dc75b12b9942575e84ae54",
-    "notas": "Mensagens ML: pedido automatico dos dados do layout (chave em Configuracoes) e anexo nas respostas. Aprovacao Layout: icones, enviar layout ao cliente, voltar para rascunho e status automatico. Campo do motoboy nas Configuracoes."
+    "versao": "1.8.3.1",
+    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.3.1/AfixLoja-1.8.3.1.zip",
+    "sha256": "abeac7f1eaa1054a7c446d84bff865d99100948777baedf9d5400518251693db",
+    "notas": "Configuracoes: removida a opcao provisoria de montagem de etiquetas da versao estavel."
 }
