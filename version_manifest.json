@@ -1,6 +1,6 @@
 {
-    "versao": "1.8.2",
-    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.2/AfixLoja-1.8.2.zip",
-    "sha256": "2f410dee95f6da1d6a8708b3105f2fa4054873fab6d308651de0e49d972c5929",
-    "notas": "Aprovacao Layout: botao Editar no layout pronto anexado ao pedido (corrige pedido, cliente e e-mail ou troca o arquivo)."
+    "versao": "1.8.3",
+    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.3/AfixLoja-1.8.3.zip",
+    "sha256": "0aff04cfcf2008bdf27a85ca5ca153170955c0f868dc75b12b9942575e84ae54",
+    "notas": "Mensagens ML: pedido automatico dos dados do layout (chave em Configuracoes) e anexo nas respostas. Aprovacao Layout: icones, enviar layout ao cliente, voltar para rascunho e status automatico. Campo do motoboy nas Configuracoes."
 }
