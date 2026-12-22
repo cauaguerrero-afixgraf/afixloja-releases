@@ -1,6 +1,6 @@
 {
-    "versao": "1.8.5",
-    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.5/AfixLoja-1.8.5.zip",
-    "sha256": "76f634aecdff7b21317abdea50228a12bdeb1b176accf1aaffdb5ead660f6918",
-    "notas": "Enviar E-mail: os modelos agora ficam numa biblioteca \u00fanica, compartilhada entre os computadores. D\u00e1 para importar modelos (.html, .txt ou .docx), escrever na pr\u00f3pria tela com formata\u00e7\u00e3o simples, editar (l\u00e1pis) e excluir. O n\u00famero do pedido passou a ser opcional e h\u00e1 a vari\u00e1vel [Atendente], com o nome informado na tela In\u00edcio. E-mail de aprova\u00e7\u00e3o de layout: texto novo, conforme o modelo do Layout (com o checklist), igual em Aprova\u00e7\u00e3o Layout, Montar Layout, Trof\u00e9u e Enviar E-mail. Em Aprova\u00e7\u00e3o Layout o e-mail j\u00e1 abre com o destinat\u00e1rio: o e-mail do cliente no Magento. Trof\u00e9u: no lugar da sangria, a impress\u00e3o respeita uma margem interna (padr\u00e3o 5 mm), configur\u00e1vel em 'Outras op\u00e7\u00f5es'; valor negativo vira sangria."
+    "versao": "1.8.5.1",
+    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.5.1/AfixLoja-1.8.5.1.zip",
+    "sha256": "e3759a6bf14682e4023b292811fe1cf2aca9f2c4b404df891103a67157b9e00f",
+    "notas": "Pedidos da Loja: o filtro da lista ganhou a coluna 'Tipo de envio' (Frete gr\u00e1tis, Econ\u00f4mico, R\u00e1pido, Retirada no local e Outros), igual ao dos pedidos do Mercado Livre. In\u00edcio: o n\u00famero dos pedidos do Mercado Livre nas listas aparece abreviado (retic\u00eancias + 7 \u00faltimos d\u00edgitos), do tamanho dos da Loja."
 }
