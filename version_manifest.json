@@ -1,6 +1,6 @@
 {
-    "versao": "1.8.5.2",
-    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.5.2/AfixLoja-1.8.5.2.zip",
-    "sha256": "f2b04dd801b3f92c87099388506df4111a2f1416e3bda0a4c0202dc0ef27ee8f",
-    "notas": "Montar Layout: um clique no elemento da etiqueta abre o menu de alinhamento (esquerda, centro, direita, topo, meio, base e centralizar). Shift + clique seleciona mais de um elemento (mover, alinhar e distribuir em grupo) e Ctrl + Z / Ctrl + Shift + Z desfazem e refazem as posi\u00e7\u00f5es. Montar Layout: o elemento selecionado ganhou al\u00e7as nos lados, para aumentar ou diminuir s\u00f3 uma lateral por vez; nenhum elemento come\u00e7a selecionado. Montar Layout: a margem de seguran\u00e7a aparece sempre na pr\u00e9via, com legenda (s\u00f3 na tela: n\u00e3o sai no PNG nem no layout de aprova\u00e7\u00e3o). Montar Layout: nas op\u00e7\u00f5es avan\u00e7adas, nova op\u00e7\u00e3o 'S\u00f3 a logo do cliente' (logo centralizada, sem c\u00f3digo, t\u00edtulo nem numera\u00e7\u00e3o)."
+    "versao": "1.8.5.3",
+    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.5.3/AfixLoja-1.8.5.3.zip",
+    "sha256": "9629b50adee46b23c6830492aa17d9c944c9fc32bf3869cf1c0a524263ab4616",
+    "notas": "Aprova\u00e7\u00e3o Layout: ao enviar o layout ao cliente (e-mail da Loja ou mensagem do Mercado Livre), o pedido passa a 'Layout enviado' tamb\u00e9m na planilha de controle."
 }
