@@ -1,6 +1,6 @@
 {
-    "versao": "1.8.5.1",
-    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.5.1/AfixLoja-1.8.5.1.zip",
-    "sha256": "e3759a6bf14682e4023b292811fe1cf2aca9f2c4b404df891103a67157b9e00f",
-    "notas": "Pedidos da Loja: o filtro da lista ganhou a coluna 'Tipo de envio' (Frete gr\u00e1tis, Econ\u00f4mico, R\u00e1pido, Retirada no local e Outros), igual ao dos pedidos do Mercado Livre. In\u00edcio: o n\u00famero dos pedidos do Mercado Livre nas listas aparece abreviado (retic\u00eancias + 7 \u00faltimos d\u00edgitos), do tamanho dos da Loja."
+    "versao": "1.8.5.2",
+    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.5.2/AfixLoja-1.8.5.2.zip",
+    "sha256": "f2b04dd801b3f92c87099388506df4111a2f1416e3bda0a4c0202dc0ef27ee8f",
+    "notas": "Montar Layout: um clique no elemento da etiqueta abre o menu de alinhamento (esquerda, centro, direita, topo, meio, base e centralizar). Shift + clique seleciona mais de um elemento (mover, alinhar e distribuir em grupo) e Ctrl + Z / Ctrl + Shift + Z desfazem e refazem as posi\u00e7\u00f5es. Montar Layout: o elemento selecionado ganhou al\u00e7as nos lados, para aumentar ou diminuir s\u00f3 uma lateral por vez; nenhum elemento come\u00e7a selecionado. Montar Layout: a margem de seguran\u00e7a aparece sempre na pr\u00e9via, com legenda (s\u00f3 na tela: n\u00e3o sai no PNG nem no layout de aprova\u00e7\u00e3o). Montar Layout: nas op\u00e7\u00f5es avan\u00e7adas, nova op\u00e7\u00e3o 'S\u00f3 a logo do cliente' (logo centralizada, sem c\u00f3digo, t\u00edtulo nem numera\u00e7\u00e3o)."
 }
