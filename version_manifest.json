@@ -1,6 +1,6 @@
 {
-    "versao": "1.8.5.3",
-    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.5.3/AfixLoja-1.8.5.3.zip",
-    "sha256": "9629b50adee46b23c6830492aa17d9c944c9fc32bf3869cf1c0a524263ab4616",
-    "notas": "Aprova\u00e7\u00e3o Layout: ao enviar o layout ao cliente (e-mail da Loja ou mensagem do Mercado Livre), o pedido passa a 'Layout enviado' tamb\u00e9m na planilha de controle."
+    "versao": "1.8.5.4",
+    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.5.4/AfixLoja-1.8.5.4.zip",
+    "sha256": "4217474486084143efe213d19f066812781b57ea312504646dacf9f6551bbc33",
+    "notas": "In\u00edcio: o l\u00e1pis ao lado da sauda\u00e7\u00e3o voltou a abrir a janela para mudar o nome."
 }
