@@ -1,6 +1,6 @@
 {
-    "versao": "1.8.5.5",
-    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.5.5/AfixLoja-1.8.5.5.zip",
-    "sha256": "d5400e4c6929eac327c146546e4b5d72f44a6bbdfdf63880ca9c7bd631c30c0a",
-    "notas": "OS do Mercado Livre: agora aceita a logo do cliente (uma para todos os produtos ou uma por produto), como a da Loja. A logo vai na OS e sobe para a pasta de logotipos do Drive. Or\u00e7amento para o E-commerce: nova forma de entrega 'Motoboy'."
+    "versao": "1.8.6",
+    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.6/AfixLoja-1.8.6.zip",
+    "sha256": "d8c19eb68f12a3a004683f13f091d57d456fb7e6de09b792dec7415ba76f1499",
+    "notas": "Falar com cliente: nova aba \"Perguntas ML\" com as perguntas dos an\u00fancios do Mercado Livre. Cada pergunta mostra a foto do produto da loja, o t\u00edtulo, h\u00e1 quanto tempo foi feita, o cliente e se est\u00e1 \"A responder\" ou \"Respondida\". Perguntas ML: filtro \"A responder\" / \"Todas perguntas\", resposta pela pr\u00f3pria tela (com as mensagens frequentes) e aviso de pergunta nova com som, n\u00famero no menu e aviso na tela."
 }
