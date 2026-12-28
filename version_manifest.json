@@ -1,6 +1,6 @@
 {
-    "versao": "1.8.5.4",
-    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.5.4/AfixLoja-1.8.5.4.zip",
-    "sha256": "4217474486084143efe213d19f066812781b57ea312504646dacf9f6551bbc33",
-    "notas": "In\u00edcio: o l\u00e1pis ao lado da sauda\u00e7\u00e3o voltou a abrir a janela para mudar o nome."
+    "versao": "1.8.5.5",
+    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.5.5/AfixLoja-1.8.5.5.zip",
+    "sha256": "d5400e4c6929eac327c146546e4b5d72f44a6bbdfdf63880ca9c7bd631c30c0a",
+    "notas": "OS do Mercado Livre: agora aceita a logo do cliente (uma para todos os produtos ou uma por produto), como a da Loja. A logo vai na OS e sobe para a pasta de logotipos do Drive. Or\u00e7amento para o E-commerce: nova forma de entrega 'Motoboy'."
 }
