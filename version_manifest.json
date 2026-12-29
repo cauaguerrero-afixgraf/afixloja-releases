@@ -1,6 +1,6 @@
 {
-    "versao": "1.8.6",
-    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.6/AfixLoja-1.8.6.zip",
-    "sha256": "d8c19eb68f12a3a004683f13f091d57d456fb7e6de09b792dec7415ba76f1499",
-    "notas": "Falar com cliente: nova aba \"Perguntas ML\" com as perguntas dos an\u00fancios do Mercado Livre. Cada pergunta mostra a foto do produto da loja, o t\u00edtulo, h\u00e1 quanto tempo foi feita, o cliente e se est\u00e1 \"A responder\" ou \"Respondida\". Perguntas ML: filtro \"A responder\" / \"Todas perguntas\", resposta pela pr\u00f3pria tela (com as mensagens frequentes) e aviso de pergunta nova com som, n\u00famero no menu e aviso na tela."
+    "versao": "1.8.6.1",
+    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.6.1/AfixLoja-1.8.6.1.zip",
+    "sha256": "9a83325707f26e41894180a4f6ac87ca098e80e5e0bcbfc3bc1173a0693e3039",
+    "notas": "Montar Layout: em pedido do Mercado Livre, \"Enviar layout para aprova\u00e7\u00e3o\" agora envia pela conversa do ML (com o layout em anexo), em vez de criar um e-mail. Depois de enviar, o pedido passa para \"Layout enviado\" na planilha."
 }
