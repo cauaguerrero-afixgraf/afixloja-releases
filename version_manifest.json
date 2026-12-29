@@ -1,6 +1,6 @@
 {
-    "versao": "1.8.6.2",
-    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.6.2/AfixLoja-1.8.6.2.zip",
-    "sha256": "45531c58045a15981811fc6d8e24feecccd35c1b9dc5035a793a74b74df04bd2",
-    "notas": "Enviar layout pela conversa do Mercado Livre: agora aceita tamb\u00e9m o n\u00famero do carrinho da venda, que dava o erro \"Order do not exists\"."
+    "versao": "1.8.6.3",
+    "link_download": "https://github.com/cauaguerrero-afixgraf/afixloja-releases/releases/download/v1.8.6.3/AfixLoja-1.8.6.3.zip",
+    "sha256": "8c1adce55a80edd4cdde69c89c4b745d940d9075cd6bbb58c12a388cb47d39a2",
+    "notas": "Configura\u00e7\u00f5es: agora d\u00e1 para escolher a mensagem frequente que acompanha o layout enviado para aprova\u00e7\u00e3o pela conversa do Mercado Livre (Montar Layout e Aprova\u00e7\u00e3o Layout). A escolha vale para todos os computadores, como a da mensagem autom\u00e1tica de dados."
 }
